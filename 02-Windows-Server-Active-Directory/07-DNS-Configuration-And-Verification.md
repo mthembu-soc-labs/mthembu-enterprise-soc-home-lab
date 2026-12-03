@@ -209,7 +209,7 @@ This confirmed that reverse DNS resolution was working through the local DNS ser
 | PTR record creation | Passed |
 | Reverse DNS using Resolve-DnsName | Passed |
 | Reverse DNS using nslookup on DC01 | Passed |
-| Reverse DNS from CLIENT01 | Pending final verification |
+| Reverse DNS from CLIENT01 | Passed |
 
 ## 10. Lessons Learned
 
