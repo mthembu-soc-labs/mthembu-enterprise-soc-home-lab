@@ -72,17 +72,34 @@ All configurations, practical exercises, troubleshooting activities, and investi
 
 This repository is continuously updated as infrastructure is deployed, tested, and documented.
 
-| Project Component | Status |
-|---|---|
-| Virtual Machine Deployment | Completed |
-| Network Infrastructure | In Progress |
-| Windows Server & Active Directory | In Progress |
-| Linux Server Infrastructure | In Progress |
-| Wazuh SIEM | In Progress |
-| Security Monitoring | Planned |
-| Incident Response | Planned |
-| Security Testing | Planned |
-| Technical Reporting | In Progress |
+
+## Overall Lab Progress
+
+| Machine | Progress | Status |
+|---|---:|---|
+| DC01 | 97% | Final documentation review |
+| CLIENT01 | 99% | Final documentation review |
+| **Combined** | **98%** | **Near completion** |
+
+### Visual Progress
+
+**DC01 — 97%**
+```text
+[███████████████████░] 97%
+```
+
+**CLIENT01 — 99%**
+```text
+[████████████████████] 99%
+```
+
+**Combined — 98%**
+```text
+[████████████████████] 98%
+```
+
+> Progress percentages are working estimates based on completed configuration, testing, and documentation. They are not formal measurements.
+
 
 ## Learning Outcomes
 
